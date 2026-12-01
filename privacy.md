@@ -13,7 +13,7 @@ Jaco Rclone Backup is a personal tool used by its owner only. No other person us
 
 ## What data the app accesses
 
-The app accesses the owner's Google Drive, using the Google Drive API, solely to read one file: `Finance/Finance.xlsx` in the owner's Drive.
+The app accesses the owner's Google Drive, using the Google Drive API, solely to read one file: in the owner's Drive.
 
 It does not access any other files, folders, emails, contacts, calendar data, or any data belonging to anyone else.
 
